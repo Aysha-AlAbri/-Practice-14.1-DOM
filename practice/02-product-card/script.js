@@ -9,5 +9,12 @@
 // The card shows "Keyboard", "12 OMR" and "In stock: 5".
 
 const product = { name: "Keyboard", price: 12, stock: 5 };
+const userName = document.querySelector(".name");
+userName.textContent = product.name;
 
-// your code
+const userPrice = document.querySelector(".price");
+userPrice.textContent = product.price + " OMR";
+
+const userStock = document.querySelector(".stock");
+userStock.textContent = "In stock: " + product.stock;
+
