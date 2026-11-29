@@ -10,3 +10,23 @@
 // "Reset" shows 0, and "-" keeps it at 0.
 
 // your code
+const countDisplay = document.getElementById('count');
+const minusBtn = document.getElementById('minus');
+const plusBtn = document.getElementById('plus');
+const resetBtn = document.getElementById('reset');
+
+let count = 0;
+plusBtn.addEventListener('click', () => {
+    count++;
+    countDisplay.textContent = count;
+});
+minusBtn.addEventListener('click', () => {
+    if (count > 0) {
+        count--;
+        countDisplay.textContent = count;
+    }
+});
+resetBtn.addEventListener('click', () => {
+    count = 0;
+    countDisplay.textContent = count;
+});
