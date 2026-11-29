@@ -17,3 +17,18 @@ const images = [
 ];
 
 // your code
+const photo = document.getElementById('photo');
+const position = document.getElementById('position');
+const nextBtn = document.getElementById('next');
+let currentIndex = 0;
+
+nextBtn.addEventListener('click', () => {
+  currentIndex++;
+
+  if (currentIndex >= images.length) {
+    currentIndex = 0;
+  }
+  photo.src = images[currentIndex].src;
+  photo.alt = images[currentIndex].alt;
+  position.textContent = `${currentIndex + 1} / ${images.length}`;
+});
