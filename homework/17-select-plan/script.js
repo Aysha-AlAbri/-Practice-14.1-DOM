@@ -10,3 +10,13 @@
 // Click "Basic": only Basic is selected.
 
 // your code
+const cards = document.querySelectorAll('.card');
+const result = document.getElementById('result');
+
+cards.forEach(card => {
+    card.addEventListener('click', () => {
+        cards.forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        result.textContent = `You chose: ${card.textContent}`;
+    });
+});
