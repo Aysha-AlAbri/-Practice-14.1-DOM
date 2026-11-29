@@ -8,3 +8,9 @@
 // Second click: the card is white again.
 
 // your code
+const card = document.getElementById('card');
+const toggleBtn = document.getElementById('toggle-btn');
+
+toggleBtn.addEventListener('click', () => {
+    card.classList.toggle('highlight');
+});
