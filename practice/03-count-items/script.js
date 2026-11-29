@@ -9,3 +9,7 @@
 // If you add one more <li> in index.html, it shows "Items: 5".
 
 // your code
+const items = document.querySelectorAll('.item');
+const countLength = document.getElementById('count');
+
+countLength.textContent = `Items: ${items.length}`;
